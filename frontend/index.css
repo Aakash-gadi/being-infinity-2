@@ -17,3 +17,18 @@
     padding:5px;
     margin-bottom:6px;
 }
+#navbar {
+    border-style:solid;
+    text-align:center;
+    background-color:gray;
+    margin-bottom:3%;
+    padding:10px;
+}
+
+#navbar a{
+    padding:10px;
+    text-decoration:none;
+    color:darkgoldenrod}
+body{
+    margin:0px;
+}

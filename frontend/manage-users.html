@@ -302,10 +302,17 @@ function callApi(method, url, body) {
         return { ok: res.ok, status: res.status, data: parseJson(text) };
       });
     })
-    .catch(function () {
-      return { ok: false, status: 0, data: { message: "Can't reach the server." } };
-    });
+    .catch(function (error) {
+    console.error("API Error:", error);
+
+    return {
+        ok: false,
+        status: 0,
+        data: { message: error.message }
+    };
+});
 }
+
 
 // When a route is not written yet, Express replies 404 with an HTML page
 // that says "Cannot GET /api/users". Our own 404s are JSON, so we can tell them apart.
